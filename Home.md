@@ -1,5 +1,10 @@
+# Table of Contents
+1. [Types of Technical Writing Documentation](#Types-of-Technical-Writing-Documentation)
+2. [End-user documentation](#End-user-Documentation)
+
+
 Welcome to the Technical-writin wiki!
-# Types of technical writing documentation
+# Types of Technical Writing Documentation
 
 ## End-user documentation 
 End-user documentation aims to empower the user of a product by helping them understand the core functionality of a product and how to solve common troubleshooting issues. This form of writing is observed in [types of technical documentation] such as user manuals, legal disclaimers, employee handbooks, and website help centers.
