@@ -1,18 +1,24 @@
 # Table of Contents
 1. [Types of Technical Writing Documentation](#Types-of-Technical-Writing-Documentation)
 2. [End-user documentation](#End-user-Documentation)
-
+3. [Expert-to-Expert Technical Writing](Expert-to-Expert-Technical-Writing)
+4. [Process Documentation](Process-Documentation)
+5. [Technical Marketing Communications](Technical-Marketing-Communications)
+6. [User Manuals](User-Manuals)
+7. [Software Installation Guide](Software-Installation-Guide)
+8. [Standard Operating Procedures (SOP)](Standard-Operating-Procedures-(SOP))
+9. [API Documentation](API-Documentation)
 
 Welcome to the Technical-writin wiki!
 # Types of Technical Writing Documentation
 
-## End-user documentation 
+## End-user Documentation 
 End-user documentation aims to empower the user of a product by helping them understand the core functionality of a product and how to solve common troubleshooting issues. This form of writing is observed in [types of technical documentation] such as user manuals, legal disclaimers, employee handbooks, and website help centers.
 
 ## Expert-to-Expert Technical Writing
 A niche style of technical writing, this documentation includes types such as research summaries, legal documents, and white papers. These technical writing examples are written by experts, for experts, to help them dive deeper into a complex, industry-specific topic. 
 
-## Process documentation 
+## Process Documentation 
 Process documentation is a form of technical writing that is designed for internal use by organizations to share knowledge on how to complete a task, with an emphasis on creating consistent, company-wide procedures. Examples of this type of technical writing include step-by-step process guides, internal wikis, KPI and goal reporting, OKRs, and HR policies.
 
 ## Technical Marketing Communications
