@@ -1,6 +1,6 @@
 # Table of Contents
 1. [Types of Technical Writing Documentation](#Types-of-Technical-Writing-Documentation)
-2. [End-user documentation](#End--user-Documentation)
+2. [End-user Documentation](#End-user-Documentation)
 3. [Expert-to-Expert Technical Writing](Expert-to-Expert-Technical-Writing)
 4. [Process Documentation](Process-Documentation)
 5. [Technical Marketing Communications](Technical-Marketing-Communications)
