@@ -6,7 +6,7 @@
 5. [Technical Marketing Communications](#Technical-Marketing-Communications)
 6. [User Manuals](#User-Manuals)
 7. [Software Installation Guides](#Software-Installation-Guides)
-8. [Standard Operating Procedures (SOP)](#Standard-Operating-Procedures-(SOP))
+8. [Standard Operating Procedures](#Standard-Operating-Procedures)
 9. [API Documentation](#API-Documentation)
 
 Welcome to the Technical-writin wiki!
@@ -33,8 +33,8 @@ Computer software must be equipped with software documentation, such as installa
 A well-written installation guide must include detailed workflows, video tutorials, FAQs, and a troubleshooting guide. Often the programmers automate the process, and the technical writer authors alert boxes and the ReadMe file.
 Software installation guides can be easily created, published, and maintained with [software documentation tools].
 
-## Standard Operating Procedures (SOP)
-SOPs are holistic processes to help employees work in unison and accomplish various tasks in an organization. SOPs are a form of process documentation that ensures smoother internal operations and workflows by making business processes more efficient and economical. Examples of an SOP document include anything from payroll processing to manufacturing guidelines.
+## Standard Operating Procedures
+Standard Operating Procedures (SOP) are holistic processes to help employees work in unison and accomplish various tasks in an organization. SOPs are a form of process documentation that ensures smoother internal operations and workflows by making business processes more efficient and economical. Examples of an SOP document include anything from payroll processing to manufacturing guidelines.
 
 ## API Documentation 
 API documentation helps your customers’ developers interact easily with a product’s code to implement an API effectively. It contains instructions and tutorials to simplify integration with other APIs such as web-API, software API, and SCPIs.
