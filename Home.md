@@ -5,7 +5,7 @@
 4. [Process Documentation](#Process-Documentation)
 5. [Technical Marketing Communications](#Technical-Marketing-Communications)
 6. [User Manuals](#User-Manuals)
-7. [Software Installation Guide](#Software-Installation-Guide)
+7. [Software Installation Guides](#Software-Installation-Guides)
 8. [Standard Operating Procedures (SOP)](#Standard-Operating-Procedures-(SOP))
 9. [API Documentation](#API-Documentation)
 
