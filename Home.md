@@ -39,9 +39,6 @@ SOPs are holistic processes to help employees work in unison and accomplish vari
 ## API Documentation 
 API documentation helps your customers’ developers interact easily with a product’s code to implement an API effectively. It contains instructions and tutorials to simplify integration with other APIs such as web-API, software API, and SCPIs.
 
-| col1 | col2 | col3 |
---- | --- | ---
-| col1 txt | col2 text | col3 text |
 
 **Information Type** | **Description**
 --- | ---
